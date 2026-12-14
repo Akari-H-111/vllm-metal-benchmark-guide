@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480" font-family="Arial, sans-serif" fill="#f4f8ff" role="img" aria-labelledby="title desc">
+  <title id="title">Median time to first token in a closed-loop benchmark</title>
+  <desc id="desc">M5 Pro, Qwen3-4B target only. Fixed versus varied output lengths took 54 versus 53 milliseconds at concurrency one and 340 versus 104 at concurrency four. Source: vllm-metal issue 1540.</desc>
+  <rect width="800" height="480" rx="24" fill="#10243a"/>
+  <text x="32" y="51" font-size="35" font-weight="bold">Median TTFT (ms)</text>
+  <text x="768" y="50" text-anchor="end" font-size="25" fill="#c3d5e7">M5 Pro · Qwen3-4B · Target only</text>
+  <g font-size="25" font-weight="bold">
+    <rect x="33" y="83" width="26" height="18" fill="#ffb678"/>
+    <text x="72" y="102">Fixed · 128 tokens</text>
+    <rect x="370" y="83" width="26" height="18" fill="#53e1cc"/>
+    <text x="409" y="102">Varied · 64–192 tokens</text>
+  </g>
+  <path d="M32 128H768 M32 260H768" stroke="#365069"/>
+  <path d="M154 146V374 M314 146V374 M474 146V374 M634 146V374" stroke="#405972" stroke-dasharray="4 6"/>
+  <g font-size="31" font-weight="bold">
+    <text x="32" y="205">C = 1</text>
+    <text x="32" y="337">C = 4</text>
+    <path fill="#ffb678" d="M154 153h86.4v32H154z M154 285h544v32H154z"/>
+    <path fill="#53e1cc" d="M154 201h84.8v32H154z M154 333h166.4v32H154z"/>
+    <text x="254" y="180">54</text><text x="252" y="228">53</text>
+    <text x="710" y="312">340</text><text x="334" y="360">104</text>
+  </g>
+  <g font-size="23" fill="#c3d5e7" text-anchor="middle">
+    <text x="154" y="409">0</text><text x="314" y="409">100</text>
+    <text x="474" y="409">200</text><text x="634" y="409">300</text>
+  </g>
+  <text x="32" y="458" font-size="24" fill="#c3d5e7">C = client concurrency · Closed loop · Custom client</text>
+</svg>
